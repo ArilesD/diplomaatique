@@ -11,11 +11,27 @@ L’application permet de :
 
 **Outils :** Python, expressions régulières, SQLite et Flask.
 
-## Aperçu du projet
+## Aperçus du projet
 
-![Recherche et consultation d’un arrêté dans la base universitaire de DiplomAAtique.](docs/presentation.gif)
+L’application utilise la base universitaire d’origine : **19 595 arrêtés et 74 640 articles** extraits des recueils administratifs.
 
-L’application utilise la base universitaire d’origine : **19 595 arrêtés et 74 640 articles** extraits des recueils administratifs, également visibles dans la vidéo.
+### Retrouver un arrêté
+
+Saisir un mot-clé et choisir une préfecture pour réduire la liste des résultats. Ici, la recherche porte sur la **vidéoprotection** dans les **Yvelines**.
+
+![Recherche du mot vidéoprotection dans les arrêtés des Yvelines, avec les filtres et les résultats.](docs/recherche-arretes.jpg)
+
+### Consulter sa fiche
+
+Ouvrir un résultat pour retrouver son numéro, sa date, sa préfecture, les pages du recueil et le lien vers le PDF source. Cet exemple concerne la gare de Poissy.
+
+![Fiche de l’arrêté concernant la gare de Poissy, avec ses références et son PDF source.](docs/fiche-arrete.jpg)
+
+### Lire les articles extraits
+
+La même fiche présente les articles repérés dans le texte du recueil, pour les consulter séparément.
+
+![Articles extraits de l’arrêté concernant la gare de Poissy.](docs/articles-arrete.jpg)
 
 ## Télécharger et lancer
 
