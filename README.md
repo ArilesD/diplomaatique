@@ -11,6 +11,8 @@ L’application permet de :
 
 **Outils :** Python, expressions régulières, SQLite et Flask.
 
+[Présentation du projet dans mon portfolio](https://ariles.pages.dev/#fiche-diplomaatique)
+
 ## Aperçus du projet
 
 L’application utilise la base universitaire d’origine : **19 595 arrêtés et 74 640 articles** extraits des recueils administratifs.
